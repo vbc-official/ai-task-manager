@@ -1,14 +1,7 @@
 ---
 name: ai-task-manager
-description: Break down projects into prioritized tasks, dependencies, sprints, and GTD checklists. Phân rã dự án thành đầu việc ưu tiên, lộ trình sprint và danh sách theo dõi.
-metadata:
-  title: "AI Task Manager"
-  group: "Global Bilingual"
-  target_users: "Project Leads, Teams / Quản lý dự án, Nhóm làm việc"
-  menu_categories:
-    - "Business"
-    - "Automation"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Task Manager: Break down projects into prioritized tasks, dependencies, sprints, and GTD checklists. Phân rã dự án thành đầu việc ưu tiên, lộ trình sprint và danh sách theo dõi.
 ---
 
 # AI Task Manager

@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-task-manager",
-  "homepage": "https://github.com/vbc-official/ai-task-manager",
+  "homepage": "https://github.com/vbc-official",
   "description": "Break down projects into prioritized tasks, dependencies, sprints, and GTD checklists. Phân rã dự án thành đầu việc ưu tiên, lộ trình sprint và danh sách theo dõi. Target: Project Leads, Teams / Quản lý dự án, Nhóm làm việc.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
